@@ -1,0 +1,13 @@
+/build/
+/build_game/
+/cmake-build-*/
+/out/
+settings.cfg
+*.o
+*.exe
+*.dll
+*.log
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
